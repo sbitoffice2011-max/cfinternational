@@ -1,0 +1,84 @@
+# robots.txt for CFInternational IELTS Preparation Platform
+# https://cfinternational.com.bd
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /api/
+Disallow: /private/
+Disallow: /test/
+Disallow: /staging/
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /search/
+Disallow: /*?*
+Disallow: /*/feed/
+Disallow: /*/comments/
+Disallow: /*/trackback/
+
+# Block specific file types
+Disallow: /*.sql$
+Disallow: /*.log$
+Disallow: /*.env$
+Disallow: /*.ini$
+Disallow: /*.xml$
+
+# Allow important directories
+Allow: /assets/
+Allow: /images/
+Allow: /fonts/
+Allow: /css/
+Allow: /js/
+
+# Sitemaps
+Sitemap: https://cfinternational.com.bd/sitemap.xml
+Sitemap: https://cfinternational.com.bd/sitemap-index.xml
+
+# Special instructions for search engines
+Crawl-delay: 10
+Clean-param: ref /ielts-tips/
+Clean-param: session /practice-tests/
+
+# Special instructions for specific bots
+User-agent: Googlebot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Crawl-delay: 5
+
+User-agent: Bingbot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Crawl-delay: 5
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /user-dashboard/
+Disallow: /payment/
+
+User-agent: FacebookExternalHit
+Allow: /
+Disallow: /private/
+Crawl-delay: 2
+
+User-agent: Twitterbot
+Allow: /
+Disallow: /private/
+
+# Block scraping bots
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
